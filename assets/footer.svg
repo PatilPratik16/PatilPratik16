@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Thanks for visiting">
+  <style>
+    .drift-a { animation: driftA 14s ease-in-out infinite alternate; }
+    .drift-b { animation: driftB 18s ease-in-out infinite alternate; }
+    @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(-60px,30px); } }
+    @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(50px,-25px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .shine { animation: shine 6s linear infinite; }
+    @keyframes shine { from { transform: translateX(-400px); } to { transform: translateX(1400px); } }
+  </style>
+  
+  <defs>
+    <clipPath id="clip"><rect width="1200" height="200" rx="22"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.10"/>
+    </linearGradient>
+    
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="200" fill="#0a0a10"/>
+    <rect width="1200" height="200" fill="url(#dots)"/>
+    <ellipse class="drift-a" cx="600.0" cy="220.00000000000003" rx="504.0" ry="150.0" fill="url(#glowA)"/>
+    <ellipse class="drift-b" cx="600.0" cy="-20.000000000000018" rx="384.0" ry="120.0" fill="url(#glowB)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="198.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <text x="600" y="94" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#f1f1f5">Let's build something beautiful.</text>
+  <text x="600" y="130" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9393a7">Thanks for stopping by. My inbox is always open.</text>
+  <rect class="shine" x="0" y="164" width="300" height="1.5" fill="url(#line)"/>
+</svg>

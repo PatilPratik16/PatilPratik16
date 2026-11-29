@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Work experience timeline">
+  <style>
+    .drift-a { animation: driftA 14s ease-in-out infinite alternate; }
+    .drift-b { animation: driftB 18s ease-in-out infinite alternate; }
+    @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(-60px,30px); } }
+    @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(50px,-25px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .fade { }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .pulse2 { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
+    @keyframes pulse { from { transform: scale(1); opacity: .7; } to { transform: scale(2.4); opacity: 0; } }
+  </style>
+  
+  <defs>
+    <clipPath id="clip"><rect width="1200" height="540" rx="22"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.10"/>
+    </linearGradient>
+    
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.6" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="540" fill="#0a0a10"/>
+    <rect width="1200" height="540" fill="url(#dots)"/>
+    <ellipse class="drift-a" cx="1140.0" cy="0.0" rx="504.0" ry="405.0" fill="url(#glowA)"/>
+    <ellipse class="drift-b" cx="60.00000000000006" cy="540.0" rx="384.0" ry="324.0" fill="url(#glowB)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="538.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <rect x="79" y="76" width="2" height="414" fill="url(#rail)"/>
+  
+  <g class="fade" style="animation-delay:0.10s">
+    <circle class="pulse2" cx="80" cy="76" r="7" fill="#8b5cf6"/><circle cx="80" cy="76" r="7" fill="#8b5cf6" stroke="#0a0a10" stroke-width="3"/>
+    <text x="120" y="81" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" letter-spacing="1" fill="#5c5c70">JUN 2026 — PRESENT</text><rect x="291" y="62" width="50" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.5"/><text x="316" y="77" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#c4b5fd">NOW</text>
+    <text x="120" y="114" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" fill="#f1f1f5">Associate Software Developer</text>
+    <text x="120" y="140" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9393a7">Ciphernutz IT Services · Surat</text>
+    <text x="640" y="106" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">Rebuilt the UI for InShape, a US gym platform, with Butter CMS.</text><text x="640" y="130" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">Built the Improve Job Portal frontend for a Norway client, incl.</text><text x="640" y="154" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">improveperformance.ai with Sanity-driven icons, images and copy.</text>
+  </g>
+  <g class="fade" style="animation-delay:0.25s">
+    <circle cx="80" cy="194" r="6" fill="#0a0a10" stroke="#4b4b60" stroke-width="2"/>
+    <text x="120" y="199" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" letter-spacing="1" fill="#5c5c70">DEC 2025 — MAY 2026</text>
+    <text x="120" y="232" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" fill="#f1f1f5">Frontend Developer Intern</text>
+    <text x="120" y="258" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9393a7">Ciphernutz IT Services · Surat</text>
+    <text x="640" y="224" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">Built responsive, animated UI components with React,</text><text x="640" y="248" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">Tailwind CSS and GSAP.</text>
+  </g>
+  <g class="fade" style="animation-delay:0.40s">
+    <circle cx="80" cy="312" r="6" fill="#0a0a10" stroke="#4b4b60" stroke-width="2"/>
+    <text x="120" y="317" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" letter-spacing="1" fill="#5c5c70">JAN 2025 — APR 2025</text>
+    <text x="120" y="350" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" fill="#f1f1f5">MERN Stack Developer Intern</text>
+    <text x="120" y="376" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9393a7">Vetron IT Services · Surat</text>
+    <text x="640" y="342" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">Developed backend APIs with Node.js, Express and MongoDB;</text><text x="640" y="366" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">tested endpoints with Postman and Thunder Client.</text>
+  </g>
+  <g class="fade" style="animation-delay:0.55s">
+    <circle cx="80" cy="430" r="6" fill="#0a0a10" stroke="#4b4b60" stroke-width="2"/>
+    <text x="120" y="435" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" letter-spacing="1" fill="#5c5c70">JUN 2024 — JUL 2024</text>
+    <text x="120" y="468" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" fill="#f1f1f5">ReactJS Developer Intern</text>
+    <text x="120" y="494" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9393a7">InfoLabz IT Services · Ahmedabad</text>
+    <text x="640" y="460" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9393a7">Built responsive, component-based web pages with React.</text>
+  </g>
+</svg>

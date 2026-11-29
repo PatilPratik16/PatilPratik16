@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="GTA VI Webpage">
+  <style>
+    .drift-a { animation: driftA 14s ease-in-out infinite alternate; }
+    .drift-b { animation: driftB 18s ease-in-out infinite alternate; }
+    @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(-60px,30px); } }
+    @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(50px,-25px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  
+  <defs>
+    <clipPath id="clip"><rect width="600" height="300" rx="22"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.10"/>
+    </linearGradient>
+    
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="600" height="300" fill="#0a0a10"/>
+    <rect width="600" height="300" fill="url(#dots)"/>
+    <ellipse class="drift-a" cx="552.0" cy="0.0" rx="252.0" ry="225.0" fill="url(#glowA)"/>
+    <ellipse class="drift-b" cx="47.99999999999998" cy="300.0" rx="192.0" ry="180.0" fill="url(#glowB)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="598.5" height="298.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <rect x="36" y="36" width="52" height="52" rx="14" fill="url(#tile)"/>
+  <rect x="36" y="36" width="52" height="52" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="62" y="68.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">VI</text>
+  <rect x="410" y="47" width="110" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="465.0" y="65.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" letter-spacing="0.8" fill="#c9c9d6">MOTION STUDY</text>
+  <circle cx="546" cy="61" r="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+  <path d="M540 67 L552 55 M543 55 H552 V64" stroke="#f1f1f5" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="140" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="-0.6" fill="#f1f1f5">GTA VI Webpage</text>
+  <text x="36" y="176" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16.5" fill="#9393a7">A take on the GTA VI teaser page with motion</text><text x="36" y="201" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16.5" fill="#9393a7">graphics and scroll-based transitions.</text>
+  <rect x="36" y="234" width="60" height="28" rx="14.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="66.0" y="252.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#c9c9d6">React</text><rect x="104" y="234" width="53" height="28" rx="14.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="130.5" y="252.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#c9c9d6">GSAP</text><rect x="165" y="234" width="119" height="28" rx="14.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="224.5" y="252.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#c9c9d6">Framer Motion</text><rect x="292" y="234" width="82" height="28" rx="14.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="333.0" y="252.3" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#c9c9d6">Tailwind</text>
+</svg>
