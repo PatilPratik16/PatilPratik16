@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Pratik Patil: Frontend developer crafting animated, content-driven web experiences" />
+<img src="./assets/hero.svg" width="100%" alt="Pratik Patil, Frontend Developer: retro pixel-art title screen" />
 
 <br/><br/>
 
@@ -13,7 +13,7 @@
 
 <br/>
 
-### About
+<img src="./assets/headers/about.svg" width="100%" alt="About" />
 
 I build production websites for international clients with **React**, **Next.js** and headless CMSs like **Sanity** and **Butter CMS**. I care about motion, detail and interfaces that feel alive, usually with **GSAP** and **Framer Motion**. I'm also comfortable on the backend with Node.js, Express and MongoDB.
 
@@ -21,13 +21,13 @@ Right now I'm working on the **IPTS** section of [improveperformance.ai](https:/
 
 <br/>
 
-### Experience
+<img src="./assets/headers/experience.svg" width="100%" alt="Experience" />
 
 <img src="./assets/experience.svg" width="100%" alt="Experience: Associate Software Developer at Ciphernutz (Jun 2026 to present), Frontend Developer Intern at Ciphernutz (Dec 2025 to May 2026), MERN Stack Developer Intern at Vetron IT Services (Jan to Apr 2025), ReactJS Developer Intern at InfoLabz IT Services (Jun to Jul 2024)" />
 
 <br/><br/>
 
-### Selected work
+<img src="./assets/headers/work.svg" width="100%" alt="Selected work" />
 
 <p align="center">
   <a href="https://inshape.com"><img src="./assets/projects/inshape.svg" width="49%" alt="InShape: full UI rebuild for a US-based gym platform with Butter CMS" /></a>
@@ -40,7 +40,7 @@ Right now I'm working on the **IPTS** section of [improveperformance.ai](https:/
 
 <br/>
 
-### Toolkit
+<img src="./assets/headers/toolkit.svg" width="100%" alt="Toolkit" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb&theme=dark&perline=10" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, Express, MongoDB" />
@@ -49,18 +49,18 @@ Right now I'm working on the **IPTS** section of [improveperformance.ai](https:/
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GSAP-11111a?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Framer_Motion-11111a?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/Sanity-11111a?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity" />
-  <img src="https://img.shields.io/badge/Butter_CMS-11111a?style=flat-square" alt="Butter CMS" />
-  <img src="https://img.shields.io/badge/Claude_Code-11111a?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Cursor-11111a?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Thunder_Client-11111a?style=flat-square" alt="Thunder Client" />
+  <img src="https://img.shields.io/badge/GSAP-1d1e21?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Framer_Motion-1d1e21?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Sanity-1d1e21?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity" />
+  <img src="https://img.shields.io/badge/Butter_CMS-1d1e21?style=flat-square" alt="Butter CMS" />
+  <img src="https://img.shields.io/badge/Claude_Code-1d1e21?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Cursor-1d1e21?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Thunder_Client-1d1e21?style=flat-square" alt="Thunder Client" />
 </p>
 
 <br/>
 
-### Education
+<img src="./assets/headers/education.svg" width="100%" alt="Education" />
 
 **B.E. Computer Science Engineering** · SN Patel Institute of Technology and Research Center<br/>
 <sub>2021 – 2025 · CGPA 7.84 · Led frontend at a hackathon for *Burger King Reimagined*</sub>
@@ -78,11 +78,11 @@ Right now I'm working on the **IPTS** section of [improveperformance.ai](https:/
 
 <br/>
 
-### Activity
+<img src="./assets/headers/activity.svg" width="100%" alt="Activity" />
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PatilPratik16&bg_color=0a0a10&color=9393a7&title_color=f1f1f5&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true&radius=16&custom_title=Contributions" width="100%" alt="Contribution activity graph" />
-  <img src="https://streak-stats.demolab.com?user=PatilPratik16&background=0a0a10&border_radius=16&stroke=22222f&ring=8b5cf6&fire=22d3ee&currStreakNum=f1f1f5&currStreakLabel=c4b5fd&sideNums=f1f1f5&sideLabels=9393a7&dates=5c5c70&hide_border=true" width="100%" alt="GitHub streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PatilPratik16&bg_color=1d1e21&color=8c8c90&title_color=e6e6e6&line=c8161d&point=e6e6e6&area=true&area_color=9a0f0f&hide_border=true&radius=4&custom_title=Contributions" width="100%" alt="Contribution activity graph" />
+  <img src="https://streak-stats.demolab.com?user=PatilPratik16&background=1d1e21&border_radius=4&stroke=3d4045&ring=c8161d&fire=c8161d&currStreakNum=e6e6e6&currStreakLabel=c8161d&sideNums=e6e6e6&sideLabels=8c8c90&dates=5a5c61&hide_border=true" width="100%" alt="GitHub streak" />
 </p>
 
 <picture>
@@ -93,6 +93,6 @@ Right now I'm working on the **IPTS** section of [improveperformance.ai](https:/
 
 <br/><br/>
 
-<a href="mailto:pratikpatil886652@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something beautiful. Thanks for stopping by." /></a>
+<a href="mailto:pratikpatil886652@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Thanks for playing. Let's build something together." /></a>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=PatilPratik16&label=views&color=8b5cf6&style=flat-square" alt="Profile views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=PatilPratik16&label=views&color=9a0f0f&style=flat-square" alt="Profile views" /></p>

@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="116" height="44" viewBox="0 0 116 44" role="img" aria-label="Resume">
-  <defs>
-    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.75" y="0.75" width="114.5" height="42.5" rx="21.0" fill="#11111a" stroke="url(#b)" stroke-width="1.5"/>
-  <text x="24" y="27.5" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#f1f1f5">Resume</text>
-  <path d="M86 27 L94 19 M88 19 H94 V25" stroke="#9393a7" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="52" viewBox="0 0 194 52" shape-rendering="crispEdges" role="img" aria-label="Resume">
+<style>
+.blink{animation:blink 1.1s steps(1) infinite}
+.w1{animation:blink 3.7s steps(1) infinite}
+.w2{animation:blink 5.3s steps(1) infinite 1.2s}
+.w3{animation:blink 7.9s steps(1) infinite 2.5s}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="8" y="0" width="178" height="52" fill="#55585e"/><rect x="4" y="4" width="186" height="44" fill="#55585e"/><rect x="0" y="8" width="194" height="36" fill="#55585e"/><rect x="8" y="4" width="178" height="44" fill="#1d1e21"/><rect x="4" y="8" width="186" height="36" fill="#1d1e21"/><rect x="8" y="40" width="178" height="4" fill="#111214"/><path d="M28 15h12v3h-12zM28 18h3v3h-3zM40 18h3v3h-3zM28 21h3v3h-3zM40 21h3v3h-3zM28 24h12v3h-12zM28 27h3v3h-3zM34 27h3v3h-3zM28 30h3v3h-3zM37 30h3v3h-3zM28 33h3v3h-3zM40 33h3v3h-3zM46 15h15v3h-15zM46 18h3v3h-3zM46 21h3v3h-3zM46 24h12v3h-12zM46 27h3v3h-3zM46 30h3v3h-3zM46 33h15v3h-15zM67 15h12v3h-12zM64 18h3v3h-3zM64 21h3v3h-3zM67 24h9v3h-9zM76 27h3v3h-3zM76 30h3v3h-3zM64 33h12v3h-12zM82 15h3v3h-3zM94 15h3v3h-3zM82 18h3v3h-3zM94 18h3v3h-3zM82 21h3v3h-3zM94 21h3v3h-3zM82 24h3v3h-3zM94 24h3v3h-3zM82 27h3v3h-3zM94 27h3v3h-3zM82 30h3v3h-3zM94 30h3v3h-3zM85 33h9v3h-9zM100 15h3v3h-3zM112 15h3v3h-3zM100 18h6v3h-6zM109 18h6v3h-6zM100 21h3v3h-3zM106 21h3v3h-3zM112 21h3v3h-3zM100 24h3v3h-3zM106 24h3v3h-3zM112 24h3v3h-3zM100 27h3v3h-3zM112 27h3v3h-3zM100 30h3v3h-3zM112 30h3v3h-3zM100 33h3v3h-3zM112 33h3v3h-3zM118 15h15v3h-15zM118 18h3v3h-3zM118 21h3v3h-3zM118 24h12v3h-12zM118 27h3v3h-3zM118 30h3v3h-3zM118 33h15v3h-15z" fill="#e6e6e6"/><path d="M151 15h3v3h-3zM151 18h6v3h-6zM151 21h9v3h-9zM151 24h12v3h-12zM151 27h9v3h-9zM151 30h6v3h-6zM151 33h3v3h-3z" fill="#c8161d"/>
 </svg>
